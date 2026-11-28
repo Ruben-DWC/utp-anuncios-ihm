@@ -12,12 +12,12 @@
     "redirects": [
       {
         "source": "/carnet/:code",
-        "destination": "https://utp-anuncios.netlify.app/carnet/:code",
+        "destination": "https://utp-anuncios-sigma.vercel.app/carnet/:code",
         "type": 302
       },
       {
         "source": "/**",
-        "destination": "https://utp-anuncios.netlify.app/",
+        "destination": "https://utp-anuncios-sigma.vercel.app/",
         "type": 302
       }
     ]
